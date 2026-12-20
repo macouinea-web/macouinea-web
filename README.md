@@ -1,5 +1,9 @@
 # Small projects with a clear price and a sample
 
+**Compare a supplier price list with your store export.** Match SKUs, spot loss-making items and export a review list offline. Use the same units in both files. [Try 25 rows per file free](https://macouinea.gumroad.com/l/cost-shift-free?utm_source=github&utm_medium=profile&utm_campaign=compare_csv) or [buy Cost Shift for US$39 once](https://macouinea.gumroad.com/l/cost-shift?utm_source=github&utm_medium=profile&utm_campaign=compare_csv) for up to 50,000 rows and 15 MB per file.
+
+**Publishing a daily puzzle?** [Play five free Tidal Post charts](https://macouinea-web.github.io/tidal-post-five/) or [request a single-site licence](https://github.com/macouinea-web/tidal-post-five#for-puzzle-editors-and-game-portals) for 18 charts and 366 daily puzzles.
+
 [Watch a 14-second price comparison and an 8-second event loop](https://github.com/macouinea-web/macouinea-web/blob/main/Motion.md) · [Exemples vidéo et devis sur mesure](https://github.com/macouinea-web/macouinea-web/blob/main/Motion.md)
 
 **[Request a private estimate · Demander un devis](https://docs.google.com/forms/d/e/1FAIpQLSeHPK9e9x90w0DXPV5r4Rs6PxlWtelJrTZ-rwm3_yTf-tQsVA/viewform?usp=header)**  
