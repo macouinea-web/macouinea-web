@@ -12,7 +12,13 @@ English or French, by email. No meeting, payment or file upload needed for a quo
 | Studio video pack | Three silent vertical MP4s up to 15 seconds each from one supplied layout. You supply copy and figures. One consolidated revision. | US$285 | [Watch the examples](https://www.youtube.com/playlist?list=PLUoPqVzTRxJ8) |
 | Technical tutorial | 1,200 words, one runnable example and one revision | US$250 | [Python walkthrough](https://github.com/macouinea-web/opentelemetry-python-labs/blob/main/queue.md) |
 
-For a studio quote, select **US$285** on the form. The last three videos in the playlist illustrate the format. At US$95 per clip, the pack covers variations of a single design.
+## One campaign, three openings
+
+![Three French openings for the same pack change. A asks whether the price stayed at CHF 12, B highlights 20 fewer pieces, and C leads with a 25% rise in cost per unit.](https://raw.githubusercontent.com/macouinea-web/macouinea-web/main/Openings.gif)
+
+Only the first 3.1 seconds change. Each version then shows the same calculation. At CHF 12 per pack, a change from 100 to 80 pieces takes the unit cost from 12 to 15 centimes. This fictional example illustrates the edit. No audience test has been run.
+
+[Request the three MP4s](https://docs.google.com/forms/d/e/1FAIpQLSeHPK9e9x90w0DXPV5r4Rs6PxlWtelJrTZ-rwm3_yTf-tQsVA/viewform?usp=header) · Select **US$285** for the set, equivalent to US$95 per clip. The animation above is a cropped comparison. The deliverables are three separate vertical videos.
 
 ## Three checks before you act on a number
 
