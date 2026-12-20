@@ -1,6 +1,18 @@
-# Motion for business stories and live events
+# Conference screens and animated charts
 
-[Request a private quote](https://docs.google.com/forms/d/e/1FAIpQLSeHPK9e9x90w0DXPV5r4Rs6PxlWtelJrTZ-rwm3_yTf-tQsVA/viewform?usp=header) · Choose **Custom video quote**. Reply by email in English or French. No file upload or payment needed for an estimate.
+**Three event loops and three matching stills · US$240 estimate**
+
+[Request the US$240 event package](https://docs.google.com/forms/d/e/1FAIpQLSeHPK9e9x90w0DXPV5r4Rs6PxlWtelJrTZ-rwm3_yTf-tQsVA/viewform?usp=header) · Select **US$240** and enter your work email. We’ll confirm screen specifications, timing and price in writing before work starts. No call or file upload required for an estimate.
+
+## Can people still read the schedule during a loop?
+
+![Static conference screen with the session title Designing for clarity, start time 14:30 and Main auditorium.](Forum-card.png)
+
+[Download the silent 8-second loop preview](https://raw.githubusercontent.com/macouinea-web/macouinea-web/main/Forum-preview.mp4) · 960 × 540 · 1.2 MB
+
+The artwork moves on the right while the title, time and room stay fixed. The matching still gives the venue a fallback if video playback is unavailable.
+
+The package covers three silent 1920 × 1080 MP4s in one approved layout, three matching PNGs and one round of consolidated changes. For production, supply the final session titles, times, room names, venue playback specifications and cleared artwork. For LED walls or other aspect ratios, request a custom quote.
 
 ## What does a smaller pack cost the buyer?
 
@@ -12,16 +24,8 @@ The first shot shows the unit price rising from CHF 0.12 to CHF 0.15. The second
 
 For a similar graphic, send the two values, their units and the point you want viewers to remember. We can confirm the arithmetic and agree on the wording before animation.
 
-## Can people still read the schedule during a loop?
+[Request a custom chart estimate](https://docs.google.com/forms/d/e/1FAIpQLSeHPK9e9x90w0DXPV5r4Rs6PxlWtelJrTZ-rwm3_yTf-tQsVA/viewform?usp=header) · Choose **Custom video quote**.
 
-![Static conference screen with the session title Designing for clarity, start time 14:30 and Main auditorium.](Forum-card.png)
-
-[Download the silent 8-second loop preview](https://raw.githubusercontent.com/macouinea-web/macouinea-web/main/Forum-preview.mp4) · 960 × 540 · 1.2 MB
-
-The artwork moves on the right while the title, time and room stay fixed. The matching still gives the venue a fallback if video playback is unavailable.
-
-**Indicative fee of US$240** for three silent 1080p loops based on one approved layout, three matching PNGs and one consolidated revision. Supply the approved wording, venue playback specifications and artwork cleared for use.
-
-[Demander un devis · Request a quote](https://docs.google.com/forms/d/e/1FAIpQLSeHPK9e9x90w0DXPV5r4Rs6PxlWtelJrTZ-rwm3_yTf-tQsVA/viewform?usp=header) · Choisissez **Devis vidéo sur mesure**. Les deux exemples utilisent des données fictives.
+[Demander un devis en français](https://docs.google.com/forms/d/e/1FAIpQLSeHPK9e9x90w0DXPV5r4Rs6PxlWtelJrTZ-rwm3_yTf-tQsVA/viewform?usp=header) · Choisissez **US$240** pour le forfait conférence ou **Devis vidéo sur mesure** pour un graphique animé. Réponse par e-mail.
 
 Self-directed examples, made with code and AI assistance. No client materials are shown.
