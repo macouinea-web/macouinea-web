@@ -1,5 +1,7 @@
 # Graphics for the edit timeline
 
+[Download the transparent title test](https://github.com/macouinea-web/macouinea-web/raw/refs/heads/main/Pause-test.zip) · ZIP, 11.7 MB · MOV and instructions. Place it above your footage. At two seconds the title should appear over your picture, with no tan rectangle around it.
+
 **Luca Grassi** · Independent motion studies · Vaud, Switzerland
 
 ## A quiet beat before the next line
