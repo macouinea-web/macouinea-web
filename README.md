@@ -9,6 +9,10 @@ English or French, by email. No meeting, payment or file upload needed for a quo
 | Web page review | One page at three widths, plus one recheck | £70 | [Before and after](https://github.com/macouinea-web/visual-review-demos/blob/main/Orbit-review.pdf) |
 | CallLedger setup | Map one CSV export format to booking outcomes | US$95 | [Expected output](https://github.com/macouinea-web/CallLedger/blob/main/expected.json) |
 | Vertical video | Silent MP4 up to 15 seconds, one language, one revision. You supply text and figures. | €95–120 | [French](https://youtube.com/shorts/OTvbo9Zmq8E) · [German](https://youtube.com/shorts/zlN0YDJ-z0o) |
+| Studio video pack | Three silent vertical MP4s up to 15 seconds each from one supplied layout. You supply copy and figures. One consolidated revision. | US$285 | [Watch the examples](https://www.youtube.com/playlist?list=PLUoPqVzTRxJ8) |
+| Technical tutorial | 1,200 words, one runnable example and one revision | US$250 | [Python walkthrough](https://github.com/macouinea-web/opentelemetry-python-labs/blob/main/queue.md) |
+
+For a studio quote, select **US$285** on the form. The last three videos in the playlist illustrate the format. At US$95 per clip, the pack covers variations of a single design.
 
 ## Three checks before you act on a number
 
