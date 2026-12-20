@@ -1,4 +1,16 @@
-# Three checks before you act on a number
+# Small projects with a clear price and a sample
+
+**[Request a private estimate · Demander un devis](https://docs.google.com/forms/d/e/1FAIpQLSeHPK9e9x90w0DXPV5r4Rs6PxlWtelJrTZ-rwm3_yTf-tQsVA/viewform?usp=header)**  
+English or French, by email. No meeting, payment or file upload needed for a quote. AI-assisted work. Please keep business data out of public issues.
+
+| Project | Scope | Indicative fee | Sample |
+| --- | --- | ---: | --- |
+| Supplier price check | Compare pack sizes and unit costs for up to 100 items | €149 | [PDF and CSV](https://github.com/macouinea-web/cost-shift-free/blob/main/Suisse.md) |
+| Web page review | One page at three widths, plus one recheck | £70 | [Before and after](https://github.com/macouinea-web/visual-review-demos/blob/main/Orbit-review.pdf) |
+| CallLedger setup | Map one CSV export format to booking outcomes | US$95 | [Expected output](https://github.com/macouinea-web/CallLedger/blob/main/expected.json) |
+| Vertical video | Silent MP4 up to 15 seconds, one language, one revision. You supply text and figures. | €95–120 | [French](https://youtube.com/shorts/OTvbo9Zmq8E) · [German](https://youtube.com/shorts/zlN0YDJ-z0o) |
+
+## Three checks before you act on a number
 
 These examples use fictional records. Each includes a result you can verify without connecting a store, a phone system or a client account.
 
@@ -20,7 +32,8 @@ East has two booked calls, one open, one excluded and one to verify. Count only 
 
 [Inspect the expected output](https://github.com/macouinea-web/CallLedger/blob/main/expected.json) · [Run the CallLedger checks](https://github.com/macouinea-web/CallLedger)
 
----
+**[Request a private estimate · Demander un devis](https://docs.google.com/forms/d/e/1FAIpQLSeHPK9e9x90w0DXPV5r4Rs6PxlWtelJrTZ-rwm3_yTf-tQsVA/viewform?usp=header)**
 
-**[Request a private estimate · Demander un devis](https://docs.google.com/forms/d/e/1FAIpQLSeHPK9e9x90w0DXPV5r4Rs6PxlWtelJrTZ-rwm3_yTf-tQsVA/viewform?usp=header)**  
-Written replies in English or French. AI-assisted work. No files or payment required to ask. Please keep business data out of public issues.
+### Technical writing samples
+
+Two runnable OpenTelemetry examples in Python show what happens to a trace when work crosses [a queue](https://github.com/macouinea-web/opentelemetry-python-labs/blob/main/queue.md) or [a thread boundary](https://github.com/macouinea-web/opentelemetry-python-labs/blob/main/thread.md).
