@@ -1,5 +1,7 @@
 # Small projects with a clear price and a sample
 
+[Watch a 14-second price comparison and an 8-second event loop](https://github.com/macouinea-web/macouinea-web/blob/main/Motion.md) · [Exemples vidéo et devis sur mesure](https://github.com/macouinea-web/macouinea-web/blob/main/Motion.md)
+
 **[Request a private estimate · Demander un devis](https://docs.google.com/forms/d/e/1FAIpQLSeHPK9e9x90w0DXPV5r4Rs6PxlWtelJrTZ-rwm3_yTf-tQsVA/viewform?usp=header)**  
 English or French, by email. No meeting, payment or file upload needed for a quote. AI-assisted work. Please keep business data out of public issues.
 
