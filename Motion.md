@@ -6,11 +6,11 @@
 
 ## Can people still read the schedule during a loop?
 
-![Static conference screen with the session title Designing for clarity, start time 14:30 and Main auditorium.](Forum-card.png)
+![Animated conference screen with a rotating ribbon beside the fixed title, time and room.](Forum-loop.gif)
 
 [Download the silent 8-second loop preview](https://raw.githubusercontent.com/macouinea-web/macouinea-web/main/Forum-preview.mp4) · 960 × 540 · 1.2 MB
 
-The artwork moves on the right while the title, time and room stay fixed. The matching still gives the venue a fallback if video playback is unavailable.
+The artwork moves on the right while the title, time and room stay fixed. The [matching still](Forum-card.png) gives the venue a fallback if video playback is unavailable.
 
 The package covers three silent 1920 × 1080 MP4s in one approved layout, three matching PNGs and one round of consolidated changes. For production, supply the final session titles, times, room names, venue playback specifications and cleared artwork. For LED walls or other aspect ratios, request a custom quote.
 
