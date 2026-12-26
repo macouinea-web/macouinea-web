@@ -1,5 +1,9 @@
 # Small projects with a clear price and a sample
 
+**Missing sizes after a feed refresh?** [Compare item IDs in two CSVs with this free Python script](https://gist.github.com/macouinea-web/d53387de6ad479e9650468efd02d8be3). For an offline desktop report that also checks your current WooCommerce catalog export, see [Variation Ledger (US$19 once)](https://macouinea.gumroad.com/l/variation-ledger?utm_source=github&utm_medium=profile&utm_campaign=missing_sizes).
+
+**Le nombre de pièces par carton change ?** [Comparez gratuitement deux offres pour la quantité à commander](https://github.com/macouinea-web/achats-cartons), minimums et multiples compris. Le calculateur fonctionne hors ligne et en français.
+
 **Compare a supplier price list with your store export.** Match SKUs, spot loss-making items and export a review list offline. Use the same units in both files. [Try 25 rows per file free](https://macouinea.gumroad.com/l/cost-shift-free?utm_source=github&utm_medium=profile&utm_campaign=compare_csv) or [buy Cost Shift for US$39 once](https://macouinea.gumroad.com/l/cost-shift?utm_source=github&utm_medium=profile&utm_campaign=compare_csv) for up to 50,000 rows and 15 MB per file.
 
 **Publishing a daily puzzle?** [Play five free Tidal Post charts](https://macouinea-web.github.io/tidal-post-five/) or [request a single-site licence](https://github.com/macouinea-web/tidal-post-five#for-puzzle-editors-and-game-portals) for 18 charts and 366 daily puzzles.
